@@ -1,0 +1,97 @@
+[2026-01-21 06:34:45] [::1] Error 2 in login.php on line 6: Undefined array key "email"
+[2026-01-21 06:34:54] [::1] Error 2 in login.php on line 6: Undefined array key "email"
+[2026-01-21 06:36:33] [::1] Error 2 in login.php on line 6: Undefined array key "email"
+[2026-01-21 06:42:19] [::1] Error 2 in login.php on line 6: Undefined array key "email"
+[2026-01-21 08:51:43] [::1] Error 2 in profile.php on line 135: Undefined variable $update_success
+[21-Jan-2026 09:50:19 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a7190c9f0dsm147356955ad.31 - gsmtp
+
+[21-Jan-2026 09:50:19 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: EHLO localhost
+
+[21-Jan-2026 09:50:19 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.146.194.18]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Jan-2026 09:50:19 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: STARTTLS
+
+[21-Jan-2026 09:50:19 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[21-Jan-2026 09:50:20 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: EHLO localhost
+
+[21-Jan-2026 09:50:20 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.146.194.18]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[21-Jan-2026 09:50:20 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: AUTH LOGIN
+
+[21-Jan-2026 09:50:20 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[21-Jan-2026 09:50:20 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: [credentials hidden]
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: [credentials hidden]
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: MAIL FROM:<phpmailer80@gmail.com>
+
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 250 2.1.0 OK d9443c01a7336-2a7190c9f0dsm147356955ad.31 - gsmtp
+
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: RCPT TO:<jdque@ccc.edu.ph>
+
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 250 2.1.5 OK d9443c01a7336-2a7190c9f0dsm147356955ad.31 - gsmtp
+
+[21-Jan-2026 09:50:21 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: DATA
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 354 Go ahead d9443c01a7336-2a7190c9f0dsm147356955ad.31 - gsmtp
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: Date: Wed, 21 Jan 2026 09:50:18 +0100
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: To: jdque@ccc.edu.ph
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: From: Payroll System <phpmailer80@gmail.com>
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: Subject: Your Password Reset OTP
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: Message-ID: <VALML6RxXiWsxydU5RKP3Z6KUnnfmNSP9iW1oPTLxg@localhost>
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.2 (https://github.com/PHPMailer/PHPMailer)
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: MIME-Version: 1.0
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: 
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: 
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER:         <p>Your OTP is:</p>
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER:         <h2>974494</h2>
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER:         <p>Expires in 10 minutes.</p>
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER:     
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: 
+
+[21-Jan-2026 09:50:22 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: .
+
+[21-Jan-2026 09:50:23 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 250 2.0.0 OK  1768985423 d9443c01a7336-2a7190c9f0dsm147356955ad.31 - gsmtp
+
+[21-Jan-2026 09:50:23 Europe/Berlin] SMTP DEBUG: CLIENT -> SERVER: QUIT
+
+[21-Jan-2026 09:50:23 Europe/Berlin] SMTP DEBUG: SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a7190c9f0dsm147356955ad.31 - gsmtp
+
+[21-Jan-2026 09:50:23 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in C:\xampp\htdocs\payroll_system\send_otp.php:116
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\payroll_system\send_otp.php on line 116
