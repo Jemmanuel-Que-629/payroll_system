@@ -8,7 +8,7 @@ $hrBase = $baseViews . '/hr';
 $acctBase = $baseViews . '/accounting';
 
 $dashboardUrl = ($role == 1) ? $hrBase . '/dashboard.php' : $acctBase . '/dashboard.php';
-$facultyUrl   = $hrBase . '/faculty.php';
+$employeeUrl   = $hrBase . '/employee_masterlist.php';
 $dtrUrl       = $acctBase . '/dtr.php';
 $payrollUrl   = $acctBase . '/payroll.php';
 $ratesUrl     = $acctBase . '/rates.php';
@@ -110,9 +110,9 @@ $ratesUrl     = $acctBase . '/rates.php';
 
         <?php if ($role == 1): ?>
         <li class="nav-item">
-            <a href="<?= htmlspecialchars($facultyUrl) ?>" class="nav-link" data-bs-toggle="tooltip" data-bs-placement="right" title="Manage Faculty">
+            <a href="<?= htmlspecialchars($employeeUrl) ?>" class="nav-link" data-bs-toggle="tooltip" data-bs-placement="right" title="Employee Masterlist">
                 <span class="material-symbols-outlined me-3">groups</span>
-                <span class="link-text">Manage Faculty</span>
+                <span class="link-text">Employee Masterlist</span>
             </a>
         </li>
         <?php endif; ?>

@@ -6,7 +6,6 @@ require_once __DIR__ . '/helpers/security.php';
 // Load authentication middleware
 require_once __DIR__ . '/middleware/auth.php';
 
-
 // 1. Detect environment
 
 $isLocal = ($_SERVER['SERVER_NAME'] === 'localhost' || $_SERVER['SERVER_ADDR'] === '127.0.0.1');
@@ -76,4 +75,5 @@ if ($conn->connect_error) {
 
 // Set charset
 $conn->set_charset("utf8mb4");
+
 ?>

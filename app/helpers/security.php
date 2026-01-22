@@ -4,18 +4,37 @@
 ========================================== */
 
 /* ---- SESSION HARDENING ---- */
-ini_set('session.use_strict_mode', 1);
-ini_set('session.use_only_cookies', 1);
-ini_set('session.cookie_httponly', 1);
-ini_set('session.cookie_secure', isset($_SERVER['HTTPS']));
-ini_set('session.gc_maxlifetime', 3600);
+// These ini settings must be applied BEFORE a session is started.
+// If a session is already active (e.g. session_start() was called earlier),
+// skip changing them to avoid PHP warnings.
+if (session_status() === PHP_SESSION_NONE) {
+    ini_set('session.use_strict_mode', 1);
+    ini_set('session.use_only_cookies', 1);
+    ini_set('session.cookie_httponly', 1);
+    ini_set('session.cookie_secure', isset($_SERVER['HTTPS']));
+    ini_set('session.gc_maxlifetime', 3600);
+}
 
 /* ---- SECURITY HEADERS ---- */
 header('X-Frame-Options: DENY');
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
 header("Permissions-Policy: geolocation=(), camera=()");
-header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'");
+
+// CSP: lock things down but allow required CDNs used by the app
+// - Bootstrap CSS/JS:      cdn.jsdelivr.net
+// - Google Fonts:          fonts.googleapis.com, fonts.gstatic.com
+// - Icons & SweetAlert2:   cdnjs.cloudflare.com, cdn.jsdelivr.net
+// - jQuery/Popper:         code.jquery.com, cdn.jsdelivr.net
+// - Avatars:               ui-avatars.com
+header(
+    "Content-Security-Policy: " .
+    "default-src 'self'; " .
+    "img-src 'self' data: https://ui-avatars.com; " .
+    "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.datatables.net; " .
+    "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://code.jquery.com https://cdnjs.cloudflare.com https://cdn.datatables.net; " .
+    "font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com https://cdn.datatables.net;"
+);
 
 /* ==========================================
    HELPERS (USE EVERYWHERE)
