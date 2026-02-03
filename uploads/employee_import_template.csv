@@ -1,0 +1,2 @@
+employee_code,first_name,middle_name,last_name,name_extension,employee_type,sex,civil_status,birthday,contact_number,email,address,date_hired,base_rate,sss_no,philhealth_no,pagibig_no,status,location_name
+G-0001,Juan,,Dela Cruz,,GUARD,Male,Single,1990-01-15,0917-123-4567,juan.delacruz@example.com,"123 Sample St, Quezon City",2024-01-01,610,12-3456789-0,07-123456789-1,1234-5678-9012,Active,

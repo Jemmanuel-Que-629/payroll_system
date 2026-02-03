@@ -95,3 +95,195 @@
 Stack trace:
 #0 {main}
   thrown in C:\xampp\htdocs\payroll_system\send_otp.php on line 116
+[03-Feb-2026 10:29:09 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'payroll_db.location_rates' doesn't exist in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:49
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(49): mysqli->query('SELECT id, loca...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 49
+[03-Feb-2026 10:30:46 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:49
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(49): mysqli->query('SELECT id, loca...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 49
+[03-Feb-2026 10:30:49 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:49
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(49): mysqli->query('SELECT id, loca...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 49
+[03-Feb-2026 10:30:49 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:49
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(49): mysqli->query('SELECT id, loca...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 49
+[03-Feb-2026 10:30:49 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:49
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(49): mysqli->query('SELECT id, loca...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 49
+[03-Feb-2026 10:48:54 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_archived' in 'where clause' in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:105
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(105): mysqli->query('SELECT location...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 105
+[03-Feb-2026 10:49:28 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_archived' in 'where clause' in C:\xampp\htdocs\payroll_system\views\accounting\rates.php:105
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\rates.php(105): mysqli->query('SELECT location...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\rates.php on line 105
+[03-Feb-2026 14:21:43 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'sss_no' in 'field list' in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:321
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(321): mysqli->prepare('INSERT INTO emp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 321
+[03-Feb-2026 14:21:49 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'sss_no' in 'field list' in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:321
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(321): mysqli->prepare('INSERT INTO emp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 321
+[03-Feb-2026 14:25:05 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:334
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(334): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 334
+[03-Feb-2026 14:25:13 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:334
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(334): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 334
+[03-Feb-2026 14:26:03 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:334
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(334): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 334
+[03-Feb-2026 14:27:04 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:334
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(334): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 334
+[03-Feb-2026 14:27:15 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:334
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(334): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 334
+[03-Feb-2026 14:29:59 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:334
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(334): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 334
+[03-Feb-2026 14:34:51 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 645.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 10, 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 14:35:00 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 645.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 10, 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 14:36:08 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 645.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 10, 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 14:36:51 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-001', 'Ian Amir Venera...', 'Ian', 'Amir', 'Veneracion', 'III', 'Male', 'Married', '1983-02-14', '09565299470', 'ianveneracion@g...', '345 Backstreet ...', '2020-06-29', 'GUARD', 540.0, '12-3456789-0', '07-123456789-0', '1234-5678-9012', 'Active', 5, 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 14:51:39 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-002', 'Dio Joestar Bra...', 'Dio', 'Joestar', 'Brando', 'Sr.', 'Male', 'Single', '1977-03-10', '09565299471', 'dio@gmail.com', 'diyan lang sa k...', '2026-02-03', 'GUARD', 645.0, '12-3456789-0', '06-151651651-5', '1231-2312-3123', 'Active', 10, 2)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 14:51:45 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-002', 'Dio Joestar Bra...', 'Dio', 'Joestar', 'Brando', 'Sr.', 'Male', 'Single', '1977-03-10', '09565299471', 'dio@gmail.com', 'diyan lang sa k...', '2026-02-03', 'GUARD', 645.0, '12-3456789-0', '06-151651651-5', '1231-2312-3123', 'Active', 10, 2)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 14:54:51 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-002', 'Dio Joestar Bra...', 'Dio', 'Joestar', 'Brando', 'Sr.', 'Male', 'Single', '1977-03-10', '09565299471', 'dio@gmail.com', 'diyan lang sa k...', '2026-02-03', 'GUARD', 645.0, '12-3456789-0', '06-151651651-5', '1231-2312-3123', 'Active', 10, 2)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 15:06:42 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:486
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(486): mysqli_stmt->bind_param('sssssssssssssss...', 'EMP-002', 'Dio Joestar Bra...', 'Dio', 'Joestar', 'Brando', 'Sr.', 'Male', 'Single', '1977-03-10', '09565299471', 'dio@gmail.com', 'diyan lang sa k...', '2026-02-03', 'GUARD', 645.0, '12-3456789-0', '06-151651651-5', '1231-2312-3123', 'Active', 10, 2)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 486
+[03-Feb-2026 15:13:39 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:303
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(303): mysqli_stmt->bind_param('sssssssssssssds...', 'EMP-002', 'Dio Joestar Bra...', 'Dio', 'Joestar', 'Brando', 'Sr.', 'Male', 'Single', '1977-03-10', '09565299471', 'dio@gmail.com', 'diyan lang sa k...', '2026-02-03', 'GUARD', 645.0, '12-3456789-0', '06-151651651-5', '1231-2312-3123', 'Active', 10, 2)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 303
+[03-Feb-2026 15:14:57 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'employee_no' in 'field list' in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:293
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(293): mysqli->prepare('\r\n\t\tUPDATE empl...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 293
+[03-Feb-2026 15:16:44 Asia/Manila] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'suffix' in 'field list' in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:293
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(293): mysqli->prepare('\r\n    UPDATE em...')
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 293
+[03-Feb-2026 15:18:08 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:320
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(320): mysqli_stmt->bind_param('iisssssssssssss...', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Male', NULL, '1977-03-10', NULL, 'dio@gmail.com', 'diyan lang sa k...', NULL, NULL, NULL, NULL, NULL, NULL, 'Active', NULL, NULL)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 320
+[03-Feb-2026 15:18:58 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:320
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(320): mysqli_stmt->bind_param('iisssssssssssss...', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Male', NULL, '1977-03-10', NULL, 'dio@gmail.com', 'diyan lang sa k...', NULL, NULL, NULL, NULL, NULL, NULL, 'Active', NULL, NULL)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 320
+[03-Feb-2026 15:20:06 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:320
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(320): mysqli_stmt->bind_param('iisssssssssssss...', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Male', NULL, '1977-03-10', NULL, 'dio@gmail.com', 'diyan lang sa k...', NULL, NULL, NULL, NULL, NULL, NULL, 'Active', NULL, NULL)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 320
+[03-Feb-2026 15:20:08 Asia/Manila] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php:320
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php(320): mysqli_stmt->bind_param('iisssssssssssss...', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Male', NULL, '1977-03-10', NULL, 'dio@gmail.com', 'diyan lang sa k...', NULL, NULL, NULL, NULL, NULL, NULL, 'Active', NULL, NULL)
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\backend\employee\unified_employee_process.php on line 320
+[03-Feb-2026 16:13:41 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\
+                                CONCAT(u.first_name, ' ', \
+             ...' at line 1 in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php:140
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\payroll.php(140): PDOStatement->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php on line 140
+[03-Feb-2026 16:15:07 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\
+                                CONCAT(u.first_name, ' ', \
+             ...' at line 1 in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php:140
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\payroll.php(140): PDOStatement->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php on line 140
+[03-Feb-2026 16:15:45 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\
+                                CONCAT(u.first_name, ' ', \
+             ...' at line 1 in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php:140
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\payroll.php(140): PDOStatement->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php on line 140
+[03-Feb-2026 16:15:46 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\
+                                CONCAT(u.first_name, ' ', \
+             ...' at line 1 in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php:140
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\payroll.php(140): PDOStatement->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php on line 140
+[03-Feb-2026 16:15:46 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\
+                                CONCAT(u.first_name, ' ', \
+             ...' at line 1 in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php:140
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\payroll.php(140): PDOStatement->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php on line 140
+[03-Feb-2026 16:16:18 Asia/Manila] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\
+                                CONCAT(u.first_name, ' ', \
+             ...' at line 1 in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php:140
+Stack trace:
+#0 C:\xampp\htdocs\payroll_system\views\accounting\payroll.php(140): PDOStatement->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\payroll_system\views\accounting\payroll.php on line 140

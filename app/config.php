@@ -1,5 +1,8 @@
 <?php
 
+// Always use Asia/Manila as default timezone
+date_default_timezone_set('Asia/Manila');
+
 // Load security helpers & headers (session, CSP, etc.)
 require_once __DIR__ . '/helpers/security.php';
 

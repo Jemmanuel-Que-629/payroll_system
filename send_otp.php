@@ -25,7 +25,7 @@ if ($emailInput === '' || !filter_var($emailInput, FILTER_VALIDATE_EMAIL)) {
 /* ============================
    CHECK USER EXISTS
 ============================ */
-$stmt = $conn->prepare("SELECT user_id, email FROM users WHERE TRIM(email) = ? LIMIT 1");
+$stmt = $conn->prepare("SELECT user_id, email, first_name, last_name FROM users WHERE TRIM(email) = ? LIMIT 1");
 if (!$stmt) die("Prepare failed: " . $conn->error);
 
 $stmt->bind_param("s", $emailInput);
@@ -36,12 +36,21 @@ $stmt->close();
 
 /* SECURITY: always pretend success if user not found */
 if (!$user) {
-    header("Location: forgot_password.php?status=otp_sent");
-    exit;
+   // Redirect to OTP entry page even if user is not found
+   header("Location: forgot_password.php?status=otp_sent");
+   exit;
 }
 
 $userId = (int)$user['user_id'];
 $userEmail = str_replace(["\r", "\n"], '', $user['email']); // CLEAN DB email
+$userFirstName = trim($user['first_name'] ?? '');
+$userLastName = trim($user['last_name'] ?? '');
+$userFullName = trim($userFirstName . ' ' . $userLastName);
+
+// Store context for OTP verification & password reset
+$_SESSION['reset_user_id'] = $userId;
+$_SESSION['reset_email'] = $userEmail;
+unset($_SESSION['reset_verified']);
 
 /* ============================
    LOAD SMTP FROM .env
@@ -67,6 +76,17 @@ if (!$smtpHost || !$smtpUser || !$smtpPass) {
 $otp = str_pad(random_int(0, 999999), 6, '0', STR_PAD_LEFT);
 $expires = (new DateTime('+10 minutes'))->format('Y-m-d H:i:s');
 
+// Build a versatile OTP link (localhost vs production)
+$scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+if ($isLocal) {
+   // Adjust path if your local project folder name is different
+   $baseUrl = $scheme . '://localhost/payroll_system';
+} else {
+   $host = $_SERVER['HTTP_HOST'] ?? 'your-production-domain.com';
+   $baseUrl = $scheme . '://' . $host;
+}
+$otpLink = $baseUrl . '/otp.php';
+
 /* ============================
    SEND EMAIL (WITH DEBUG)
 ============================ */
@@ -88,13 +108,16 @@ try {
     $mail->setFrom($smtpUser, $smtpName); // MUST MATCH SMTP_USER
     $mail->addAddress($userEmail);
 
-    $mail->isHTML(true);
-    $mail->Subject = 'Your Password Reset OTP';
-    $mail->Body = "
-        <p>Hello,</p>
+   $mail->isHTML(true);
+   $mail->Subject = 'Your Password Reset OTP';
+   $mail->Body = "
+      <p>Hello " . htmlspecialchars($userFullName !== '' ? $userFullName : $userEmail, ENT_QUOTES, 'UTF-8') . ",</p>
         <p>Your OTP is:</p>
         <h2>$otp</h2>
         <p>Expires in 10 minutes.</p>
+      <p>You can also reset via this link:<br>
+         <a href='$otpLink'>$otpLink</a>
+      </p>
         <p>If you didn't request this, ignore this email.</p>
     ";
 
@@ -128,7 +151,7 @@ if (!$insert->execute()) die("Execute failed: " . $insert->error);
 $insert->close();
 
 /* ============================
-   REDIRECT TO FORGOT PASSWORD PAGE
+   REDIRECT BACK TO FORGOT PASSWORD (SweetAlert)
 ============================ */
 header("Location: forgot_password.php?status=otp_sent");
 exit;

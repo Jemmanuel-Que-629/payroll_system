@@ -12,6 +12,7 @@ $employeeUrl   = $hrBase . '/employee_masterlist.php';
 $dtrUrl       = $acctBase . '/dtr.php';
 $payrollUrl   = $acctBase . '/payroll.php';
 $ratesUrl     = $acctBase . '/rates.php';
+$archivesUrl  = $acctBase . '/archives.php';
 ?>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -134,6 +135,12 @@ $ratesUrl     = $acctBase . '/rates.php';
             <a href="<?= htmlspecialchars($ratesUrl) ?>" class="nav-link" data-bs-toggle="tooltip" data-bs-placement="right" title="Rate Per Location">
                 <span class="material-symbols-outlined me-3">location_on</span>
                 <span class="link-text">Rate Per Location</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="<?= htmlspecialchars($archivesUrl) ?>" class="nav-link" data-bs-toggle="tooltip" data-bs-placement="right" title="Archived Rates">
+                <span class="material-symbols-outlined me-3">inventory_2</span>
+                <span class="link-text">Archived Rates</span>
             </a>
         </li>
         <?php endif; ?>
